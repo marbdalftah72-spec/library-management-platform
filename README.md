@@ -20,7 +20,7 @@ Three ways to drive it, all sharing one service layer:
 ## Quick start
 
 ```bash
-cd project62-library-management-platform
+cd library-management-platform
 export PYTHONPATH=src
 
 # Seed a demo library (3 branches, 12 classic titles, 4 members, live loans)
@@ -142,4 +142,4 @@ MIT — see [LICENSE](LICENSE).
 
 ![Library Management Platform repository card](https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=library-management-platform&theme=tokyonight&hide_border=true)
 
-[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [💼 LinkedIn](https://www.linkedin.com/in/ammar-abdelfttah-4279b0325/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
+[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [💼 LinkedIn](https://www.linkedin.com/in/ammar-abdelfattah-ai/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
